@@ -11,6 +11,15 @@ TODO:
 - Add support for Twitter API v2 (if available)
 - Consider adding Reddit as alternative data source
 
+FIXME:
+- Sometimes browser crashes on high-volume collection
+- Need better handling of dynamic content loading
+- Rate limiting could be more sophisticated
+
+NOTE: This is a workaround solution since Twitter's API is now paid-only.
+We use intelligent scraping with proper rate limiting to respect their terms.
+Consider migrating to official API when budget allows.
+
 Author: Developer Team
 Last Updated: 2024-01-15
 """
