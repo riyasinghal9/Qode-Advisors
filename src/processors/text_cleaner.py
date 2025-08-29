@@ -11,6 +11,14 @@ TODO:
 - Add support for more Indian languages
 - Consider adding spell check functionality
 
+# FIXME: Sometimes crashes on very long texts (>10k chars)
+# FIXME: Language detection could be more accurate
+# FIXME: Need better handling of mixed language content
+
+# NOTE: This cleaner is designed specifically for financial market text
+# and handles common patterns found in trading discussions.
+# Consider adding domain-specific cleaning rules for other markets.
+
 Author: Developer Team
 Last Updated: 2024-01-15
 """
